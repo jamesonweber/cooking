@@ -4,7 +4,7 @@ The steps we use to go from "what should we eat?" to a cooked, meal-prepped week
 
 ## How it works
 
-This flow is meant to be run from a Claude project. It builds the recipes in the project context over time and allows you to do everything from your phone.
+First, **set your preferences.** `preferences.md` holds how many people you cook for, minimum servings, how many recipes to plan at a time, units and dislikes. If you don't have one yet, Claude asks a few questions and creates it the first time you use a skill.
 
 1. **Save a recipe.** Send Claude a recipe link (or a photo of a cookbook page, or type in your own). Claude writes it up in a standard format using your preferences: your units, your minimum servings, and any ingredients you dislike flagged so you can choose a swap. It lands in `recipes/`.
 2. **Plan the meals.** Ask Claude to plan the next meals. It picks the number of saved recipes set in your preferences (or suggests some you haven't had recently) and writes a meal plan that lists them in the order to cook them.
