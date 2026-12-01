@@ -1,10 +1,10 @@
 # cooking
 
-The steps we use to go from "what should we eat?" to a cooked, meal-prepped week, run by Claude skills in a Claude project. This repository holds the workflow with two worked examples; the full recipe collection is backed up separately.
+The steps we use to go from "what should we eat?" to a cooked, meal-prepped week, run by Claude skills in a Claude project. This repository holds the workflow with two worked examples
 
 ## How it works
 
-First, **set your preferences.** `preferences.md` holds how many people you cook for, minimum servings, how many recipes to plan at a time, units and dislikes. If you don't have one yet, Claude asks a few questions and creates it the first time you use a skill.
+This flow is meant to be run from a Claude project. It builds the recipes in the project context over time and allows you to do everything from your phone.
 
 1. **Save a recipe.** Send Claude a recipe link (or a photo of a cookbook page, or type in your own). Claude writes it up in a standard format using your preferences: your units, your minimum servings, and any ingredients you dislike flagged so you can choose a swap. It lands in `recipes/`.
 2. **Plan the meals.** Ask Claude to plan the next meals. It picks the number of saved recipes set in your preferences (or suggests some you haven't had recently) and writes a meal plan that lists them in the order to cook them.
@@ -24,4 +24,4 @@ The grocery list itself is a Claude Sheet, not a file, so it isn't in this repos
 
 ## Keeping it up to date
 
-Each time we add or change a skill, Claude opens a pull request here. New and changed recipes go to a separate recipe backup repository.
+Each time we add or change a skill, Claude opens a pull request here.
