@@ -33,11 +33,11 @@ Other files:
 Ask about staples first, then fill the sheet in one go.
 
 1. Read `/mnt/project-files/meal-plan.md` and every recipe file it links to: the dinners and any breakfast recipe in its `## Breakfast` section.
-2. **Recommend household staples** (the items in `household-staples.md` outside `## Always buy`) from the history, and wait for the answer before writing anything:
-   - Bought in 2+ orders: recommend if the orders or days since the last purchase are at or past the usual gap, with the reason, e.g. "Toilet paper: last bought 3 orders ago (Nov 2), you usually buy it every 3 orders".
-   - Bought once: recommend if that was 3+ orders ago.
-   - Never bought: do not recommend.
-   - Ask in one short message: "Recommended: X (reason), Y (reason). Also available: ... Which should I add?" (or "No staples look due. Also available: ... Want any?").
+2. **Recommend household staples** (the items in `household-staples.md` outside `## Always buy`) from real purchase patterns in the history only, and wait for the answer before writing anything. Never add a staple without the user's pick.
+   - A pattern needs at least 2 purchases in the history. Work out the actual gap in days between purchases (the average if there are 3 or more).
+   - Recommend an item only if the days since its last purchase are at or past that gap. Give the dates as the reason, e.g. "Toilet paper: bought Nov 2 and Nov 30 (every 28 days), last bought 30 days ago".
+   - Bought once or never: there is no pattern, so do not recommend it and do not guess a gap. List it under "Also available".
+   - Ask in one short message: "Recommended: X (reason). Also available: ... Which should I add?" If nothing has a pattern yet, say so plainly: "Not enough history yet to show a pattern for any staple. Available: ... Want any?"
 3. Sum the same ingredient across all the recipes (1 large + 1 yellow onion = "2, 1 large"). Turn amounts into things you buy: a bunch of cilantro, a can of chipotles ("need half"), a head of garlic. For cooked rice or pasta, give an uncooked amount marked "(estimate)". Skip water.
 4. Recipe pantry staples (salt, oil, sugar, spices, soy sauce, mirin, vinegar and similar) ALWAYS go in, marked `staple, `. Do not ask about them; the user skips them in the store.
 5. Add every `## Always buy` item from `household-staples.md`.
