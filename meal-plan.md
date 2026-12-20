@@ -26,3 +26,7 @@
 ## Why this order
 
 The tinga is cooked first because the source says it can be made ahead and the flavor deepens over time. The gyudon is quicker and goes second.
+
+## Breakfast
+
+- **Items:** Oatmeal, Pancake mix, Maple syrup

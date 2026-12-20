@@ -5,7 +5,7 @@
 <!-- Example entries. The real history stays in the project and is not synced to this repository. -->
 
 One entry per finished grocery order, newest at the top. New entries go directly below this header. Past entries are never edited or removed.
-Only items outside the recipes are logged: always-buy items, household staples and ad-hoc extras. Recipe ingredients are not logged; only the meal names are.
+Only items outside the recipes are logged: always-buy items, breakfast items, household staples and ad-hoc extras. Recipe ingredients are not logged; only the meal names are.
 Item names are short and plain (the same names used in the Grocery List sheet), so they can be matched across orders.
 Used to suggest household staples that may be running low, and to avoid repeating recent meals.
 

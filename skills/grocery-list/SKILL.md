@@ -13,7 +13,7 @@ The **Grocery List** Claude Sheet is the one and only grocery list. Its link is 
 - Read and write it only through the Claude Docs connector, following the Sheets type instructions (`guide` with `topic.sheets` first). Always read the sheet (`readSheets`, then `readCells`) right before writing.
 
 Other files:
-- `/mnt/project-files/history/grocery-history.md`: log, NEWEST FIRST. New entries go directly below the header. Never edit or remove past entries. Logs only meal names and NON-recipe items (always-buy, household staples, ad-hoc extras).
+- `/mnt/project-files/history/grocery-history.md`: log, NEWEST FIRST. New entries go directly below the header. Never edit or remove past entries. Logs only meal names and NON-recipe items (always-buy, breakfast items, household staples, ad-hoc extras).
 - `/mnt/project-files/household-staples.md`: the user edits it. `## Always buy` items go in with every meal plan. The other sections are staples to recommend when due.
 
 ## Every update: offer to clear purchased items
@@ -30,18 +30,22 @@ Other files:
 
 ## Mode 1: Add a meal plan
 
-1. Read `/mnt/project-files/meal-plan.md` and the recipe files it links to.
-2. Sum the same ingredient across both recipes (1 large + 1 yellow onion = "2, 1 large"). Turn amounts into things you buy: a bunch of cilantro, a can of chipotles ("need half"), a head of garlic. For cooked rice or pasta, give an uncooked amount marked "(estimate)". Skip water.
-3. Recipe pantry staples (salt, oil, sugar, spices, soy sauce, mirin, vinegar and similar) ALWAYS go in, marked `staple, `. Do not ask about them; the user skips them in the store.
-4. Add every `## Always buy` item from `household-staples.md`.
-5. Write all of these rows to the sheet in section order, straight away.
-6. **Recommend household staples** (the other items in `household-staples.md`) from the history:
+Ask about staples first, then fill the sheet in one go.
+
+1. Read `/mnt/project-files/meal-plan.md` and every recipe file it links to: the dinners and any breakfast recipe in its `## Breakfast` section.
+2. **Recommend household staples** (the items in `household-staples.md` outside `## Always buy`) from the history, and wait for the answer before writing anything:
    - Bought in 2+ orders: recommend if the orders or days since the last purchase are at or past the usual gap, with the reason, e.g. "Toilet paper: last bought 3 orders ago (Nov 2), you usually buy it every 3 orders".
    - Bought once: recommend if that was 3+ orders ago.
    - Never bought: do not recommend.
-7. Reply in a few lines: the sheet link, how many items were added, the ticked-items question (if any), then "Recommended: X (reason), Y (reason). Want them added?" (or "No staples look due."), and "Also available: ..." with the other staples by name.
-8. Add whatever the user picks to the sheet.
-9. Log one history entry for this meal plan (see below), including the always-buy items and any staples or extras added in steps 6 to 8.
+   - Ask in one short message: "Recommended: X (reason), Y (reason). Also available: ... Which should I add?" (or "No staples look due. Also available: ... Want any?").
+3. Sum the same ingredient across all the recipes (1 large + 1 yellow onion = "2, 1 large"). Turn amounts into things you buy: a bunch of cilantro, a can of chipotles ("need half"), a head of garlic. For cooked rice or pasta, give an uncooked amount marked "(estimate)". Skip water.
+4. Recipe pantry staples (salt, oil, sugar, spices, soy sauce, mirin, vinegar and similar) ALWAYS go in, marked `staple, `. Do not ask about them; the user skips them in the store.
+5. Add every `## Always buy` item from `household-staples.md`.
+6. Add each item on the meal plan's Breakfast **Items** line, with Amount `breakfast`, in its store section (oatmeal, coffee, pancake mix and syrup go in Canned and dry goods).
+7. Add the staples the user picked in step 2.
+8. Write all of these rows to the sheet in section order.
+9. Reply in a few lines: the sheet link, how many items were added, and the ticked-items question (if any).
+10. Log one history entry for this meal plan (see below): the dinner and breakfast recipe names, and the always-buy items, breakfast items, staples and extras added.
 
 ## Mode 2: Add ad-hoc items
 
@@ -58,4 +62,4 @@ Insert directly below the header of `grocery-history.md`, above older entries:
 - **Meals:** <recipe A>, <recipe B>   (or "none")
 - **Items:** <Name>, <Name>, ...
 ```
-Items = only non-recipe items: always-buy items, household staples and extras. Never log recipe ingredients or recipe pantry staples.
+Items = only non-recipe items: always-buy items, breakfast items, household staples and extras. Never log recipe ingredients or recipe pantry staples.
