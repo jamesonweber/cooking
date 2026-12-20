@@ -27,6 +27,14 @@
 
 The tinga is cooked first because the source says it can be made ahead and the flavor deepens over time. The gyudon is quicker and goes second.
 
+## Sides
+
+### [Simple Side Salad](recipes/simple-side-salad.md)
+
+- **Servings:** a side for most of the week's meals
+- **Serving prep:** None. Chop it all once and keep it in containers.
+- **Storage (from the source):** No fridge or freezer times given.
+
 ## Breakfast
 
 - **Items:** Oatmeal, Pancake mix, Maple syrup

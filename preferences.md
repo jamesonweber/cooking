@@ -13,6 +13,10 @@ Edit this file freely. The cooking skills read it before they run. If it is miss
 - **Recipes per plan:** 2
 - **Cooking style:** one recipe at a time, never combine or interleave the steps of two recipes
 
+## Sides
+Planning asks about sides with dinner every time and always recommends these side recipes.
+- Simple Side Salad
+
 ## Breakfast
 Planning asks about these every time. Items in brackets go on the grocery list with them.
 - Oatmeal
