@@ -11,6 +11,7 @@ Read `/mnt/project-files/preferences.md` and follow its cooking style. If it say
 2. Reply once, with all of the plan's recipes:
    - Attach every recipe file the plan links to (`/mnt/project-files/recipes/<file>.md`) and link each by its path, in cook order, e.g. `1. [Instant Pot Chicken Tinga](/mnt/project-files/recipes/chicken-tinga-instant-pot.md)`.
    - A short summary: total servings, which to cook first and why (the plan's "Why this order" line), and one line each for any "Before you start", serving prep or storage note from the plan.
-   - If the plan's `## Breakfast` section lists a breakfast recipe, attach and link its file too, after the dinners under "Breakfast", with its "Before you start" note (e.g. chill the dressing the night before). Name the usual breakfast items in one line.
+   - If the plan's `## Sides` section lists side recipes, attach and link their files after the dinners under "Sides", with any serving prep note.
+   - If the plan's `## Breakfast` section lists a breakfast recipe, attach and link its file too, after the dinners and sides under "Breakfast", with its "Before you start" note (e.g. chill the dressing the night before). Name the usual breakfast items in one line.
    - Do not paste ingredients or steps into chat. If the user asks about a step, answer it from the file.
 3. Do not add freezing or storage advice that is not in the files. Keep it readable on a phone: short lines, no tables.

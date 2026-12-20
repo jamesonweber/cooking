@@ -7,8 +7,8 @@ This file is about **developing the process**: how to change, add to and build o
 This repository must stay generic. Anyone should be able to load these skills and flows into their own Claude project and use them with their own recipes and preferences.
 
 - Do not put personal data in this repo: no real meal plans or shopping history, no links to private sheets or documents, no names, and no private recipes.
-- Example files (`preferences.md`, `meal-plan.md`, `history/grocery-history.md`, the two example recipes) show the format with sample content only. The example recipes come from public websites.
-- Household preferences (people, meal prep, minimum servings, recipes per plan, cooking style, units, dislikes) live in the user's `preferences.md`, never in a skill. Skills read that file first and, if it is missing, ask the user a few questions and create it. When you add a skill that depends on a preference, read it from `preferences.md` and add the field to the example file here.
+- Example files (`preferences.md`, `meal-plan.md`, `history/grocery-history.md`, the example recipes) show the format with sample content only. The two dinner examples come from public websites; the side salad is a plain home-made example.
+- Household preferences (people, meal prep, minimum servings, recipes per plan, cooking style, sides, units, dislikes) live in the user's `preferences.md`, never in a skill. Skills read that file first and, if it is missing, ask the user a few questions and create it. When you add a skill that depends on a preference, read it from `preferences.md` and add the field to the example file here.
 - Links and IDs a skill needs at run time (such as the grocery sheet) are stored in the user's project files and read from there. If one is missing, the skill creates the thing and records its link.
 
 ## How the pieces fit

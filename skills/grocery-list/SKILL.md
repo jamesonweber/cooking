@@ -32,7 +32,7 @@ Other files:
 
 Ask about staples first, then fill the sheet in one go.
 
-1. Read `/mnt/project-files/meal-plan.md` and every recipe file it links to: the dinners and any breakfast recipe in its `## Breakfast` section.
+1. Read `/mnt/project-files/meal-plan.md` and every recipe file it links to: the dinners, any side recipe in its `## Sides` section and any breakfast recipe in its `## Breakfast` section.
 2. **Recommend household staples** (the items in `household-staples.md` outside `## Always buy`) from real purchase patterns in the history only, and wait for the answer before writing anything. Never add a staple without the user's pick.
    - A pattern needs at least 2 purchases in the history. Work out the actual gap in days between purchases (the average if there are 3 or more).
    - Recommend an item only if the days since its last purchase are at or past that gap. Give the dates as the reason, e.g. "Toilet paper: bought Nov 2 and Nov 30 (every 28 days), last bought 30 days ago".
@@ -45,7 +45,7 @@ Ask about staples first, then fill the sheet in one go.
 7. Add the staples the user picked in step 2.
 8. Write all of these rows to the sheet in section order.
 9. Reply in a few lines: the sheet link, how many items were added, and the ticked-items question (if any).
-10. Log one history entry for this meal plan (see below): the dinner and breakfast recipe names, and the always-buy items, breakfast items, staples and extras added.
+10. Log one history entry for this meal plan (see below): the dinner, side and breakfast recipe names, and the always-buy items, breakfast items, staples and extras added.
 
 ## Mode 2: Add ad-hoc items
 
