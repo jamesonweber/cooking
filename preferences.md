@@ -13,6 +13,12 @@ Edit this file freely. The cooking skills read it before they run. If it is miss
 - **Recipes per plan:** 2
 - **Cooking style:** one recipe at a time, never combine or interleave the steps of two recipes
 
+## Breakfast
+Planning asks about these every time. Items in brackets go on the grocery list with them.
+- Oatmeal
+- Coffee
+- Pancake mix (with maple syrup)
+
 ## Units
 - **Units:** metric first, original imperial amount in [brackets] after it (to catch conversion errors)
 

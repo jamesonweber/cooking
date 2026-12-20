@@ -12,7 +12,6 @@ These are recommended when the grocery history shows they are probably due.
 - Fruit
 - Eggs
 - Butter
-- Coffee
 - Yogurt
 - Cheese
 
