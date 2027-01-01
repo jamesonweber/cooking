@@ -21,4 +21,4 @@ A widget cannot read a Claude Sheet. The grocery widget shows what Claude added,
 
 ## Art
 
-The picture is chosen by words in the dish or section name (`FOOD` and the section pictures in `widget.js`). A dish with no match gets a cooking pot. To add a picture, add an entry there.
+The picture is chosen by words in the dish or section name (`FOOD` and the section pictures in `widget.js`). A dish with no match gets a cooking pot. When you save a recipe, the `extract-recipe` skill checks that the widget has a fitting picture. If there is none, it draws one and adds it to your widget.
