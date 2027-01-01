@@ -38,4 +38,12 @@ Do not add assumptions or general guidance. This applies especially to freezing,
 5. **Write the recipe** using the template sections in order: header block, Ingredients (keep the site's groups), numbered Instructions (one action per step, rewritten in plain words, not copied verbatim), Freezing, Notes, Flags (always last).
 6. **Freezing section.** Always include the heading. Record only the freezing, defrosting, reheating and cooking-from-frozen details the source gives. If the source gives none, write "The source gives no freezing instructions."
 7. **Tags.** Main protein and meal type. Add freezer-friendly only if the source says the dish freezes.
-8. **Report back** in one short message with the file attached: title, servings, any flags and the question about them, and any conversions you were unsure of.
+8. **Check the widget picture**, if the preferences file has a `## Widgets` section with a **Meal plan widget** link; otherwise skip this step. Skip it too for an ingredient mix or sauce that is never planned as a dish.
+   - Read the live `widget.js` of that artifact. `KINDS` is a list of name patterns, tried in order, that points to the pictures in `FOOD`. A dish that matches none gets the cooking pot (`pot`).
+   - Test the recipe title and the short name that a meal plan would use (e.g. "Butter chicken"). For a recipe with a `## Choices` section, test the name of each main option instead (e.g. "Pork chops").
+   - **Covered:** both names reach a picture that looks like the dish. Change nothing. A general picture is fine when it fits, such as a soup bowl for a soup. A wrong one is not, such as a beef bowl for plain rice.
+   - **A fitting picture exists, but the name does not reach it:** add a pattern for it to `KINDS`.
+   - **No fitting picture:** draw one in the same flat, colourful style, as a new entry in `FOOD` built from the same helpers (`bowl`, `plate`, `P`, `E`, `many`), and add its pattern to `KINDS`. Put specific patterns before general ones, and check that no saved recipe changes to a wrong picture.
+   - To change the widget, follow the iphone-widget-builder skill: run its checks, look at the new picture, and update the same artifact. Keep everything else in the widget, including `data.json`, as it is.
+   - If this fails, say so. The recipe stays saved and the widget shows the cooking pot.
+9. **Report back** in one short message with the file attached: title, servings, any flags and the question about them, and any conversions you were unsure of. If the widget changed, show the new picture and say: "If the widget's card shows Update, tap it."
