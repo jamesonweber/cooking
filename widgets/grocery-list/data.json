@@ -1,0 +1,49 @@
+{
+ "at": "2026-11-19T18:00:00Z",
+ "sections": [
+  {
+   "name": "Produce",
+   "items": [
+    "Onions",
+    "Garlic",
+    "Avocado",
+    "Limes",
+    "Mixed greens"
+   ]
+  },
+  {
+   "name": "Meat",
+   "items": [
+    "Chicken breasts",
+    "Sliced beef"
+   ]
+  },
+  {
+   "name": "Dairy",
+   "items": [
+    "Milk",
+    "Eggs"
+   ]
+  },
+  {
+   "name": "Canned and dry goods",
+   "items": [
+    "Diced tomatoes",
+    "Oatmeal",
+    "Pancake mix",
+    "Maple syrup"
+   ]
+  },
+  {
+   "name": "Extras",
+   "items": [
+    "Paper towels"
+   ]
+  }
+ ],
+ "staples": [
+  "Salt",
+  "Oil",
+  "Soy sauce"
+ ]
+}

@@ -42,7 +42,8 @@ Ask the questions in this order, one message each, and wait for each answer: din
    - `## Sides`: one `### [<Recipe title>](recipes/<file>.md)` per side picked, with Servings, Serving prep and Storage, as for dinners. If nothing was picked, write "- None this time."
    - `## Breakfast`: a line `- **Items:** <item>, <item>` with the usual items picked, including the items in brackets (e.g. Pancake mix, Maple syrup). Then one `### [<Recipe title>](recipes/<file>.md)` per breakfast recipe picked, with Servings, "Before you start" (only if needed), Serving prep and Storage, as for dinners. If nothing was picked, write "- None this time."
 7. **Build the grocery list** with the grocery-list skill (Mode 1). It asks about household staples first, then fills the sheet.
-8. Reply in short plain sentences: the dinners in order (with the choices for pick-your-own recipes), total servings, the sides, the breakfast picks, and link meal-plan.md.
+8. **Update the meal plan widget**, if the preferences file has a `## Widgets` section with a **Meal plan widget** link; otherwise skip this step. Replace only `data.json` in that artifact (read the current file first, keep the same keys, and use the live version as the base version). Keys: `at` (time now, ISO), `meals` (e.g. "About 6 meals for 2"), `dinners` (list of `name`, `time`, `serves`), `sides` (list of names), `breakfast` (list of names). Use short dish names, and name a pick-your-own recipe by its picks, e.g. "Salmon and broccolini". Do not make a separate page or artifact for the meal plan. If the update fails, say so and carry on.
+9. Reply in short plain sentences: the dinners in order (with the choices for pick-your-own recipes), total servings, the sides, the breakfast picks, and link meal-plan.md.
 
 ## Rules
 - Metric first, imperial in brackets.

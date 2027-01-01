@@ -54,6 +54,14 @@ When the user says "add paper towels and bread" or similar:
 2. Reply in one line with what was added (and anything skipped as already on the list), plus the ticked-items question if any rows are ticked.
 3. Log it: if today's newest history entry exists, add the item names to its Items line; otherwise insert a new entry with `Meals: none`.
 
+## Update the grocery widget
+
+Do this at the end of Mode 1 and Mode 2, if `/mnt/project-files/preferences.md` has a `## Widgets` section with a **Grocery widget** link; otherwise skip it.
+- Replace only `data.json` in that artifact (read the current file first, keep the same keys, and use the live version as the base version). Keys: `at` (time now, ISO), `sections` (list of `name` and `items`, in store order), `staples` (list of recipe pantry staple names).
+- Mode 1: build it new from the plan's recipes, the always-buy items, the breakfast items, and the staples and extras the user picked. Mode 2: add the new items to what is there.
+- Never fill it from the sheet's contents. The widget does not show ticks or rows added by hand.
+- If the update fails, say so and carry on.
+
 ## History entry
 
 Insert directly below the header of `grocery-history.md`, above older entries:

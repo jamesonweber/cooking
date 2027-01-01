@@ -1,0 +1,24 @@
+{
+ "name": "Meal Plan",
+ "prompt": "A widget for iOS that shows the meal plan summary as colourful 2D art, with no cook order, and where clicking on the widget opens the Cooking project in Claude",
+ "look": {
+  "level": 4,
+  "style": "Dish tiles",
+  "idea": "What we are cooking, as pictures",
+  "hero": "A picture of each dish",
+  "archetype": "picture",
+  "palette": "yellow, teal, pink, sky, navy ink",
+  "type": "rounded"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "feed": true,
+ "updates": [
+  {
+   "kind": "chat",
+   "origin": "inferred"
+  }
+ ]
+}

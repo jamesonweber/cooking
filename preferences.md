@@ -23,6 +23,11 @@ Planning asks about these every time. Items in brackets go on the grocery list w
 - Coffee
 - Pancake mix (with maple syrup)
 
+## Widgets
+Optional iPhone widgets (see `widgets/` in the repository). Planning updates the meal plan widget and adding groceries updates the grocery widget. Without links here, the skills skip this.
+- **Meal plan widget:** <link to your widget>
+- **Grocery widget:** <link to your widget>
+
 ## Units
 - **Units:** metric first, original imperial amount in [brackets] after it (to catch conversion errors)
 
