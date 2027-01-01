@@ -22,6 +22,8 @@ This repository must stay generic. Anyone should be able to load these skills an
 
 In a project, these files live under `/mnt/project-files/` with the same layout as this repo. Keep file names and section headings stable, because the skills find things by them. If you change a file's format, update every skill that reads it, and the example file here.
 
+A recipe with a `## Choices` section (format in `recipes/_TEMPLATE.md`) has main ingredients that the user picks at planning time. `plan-meals` asks and writes a `- **Choices:**` line in `meal-plan.md`; `grocery-list` and `cook-plan` read that line.
+
 ## Changing or adding a skill
 
 - Each skill is `skills/<name>/SKILL.md` with `name` and `description` frontmatter. The description says when to use it, in one sentence.
