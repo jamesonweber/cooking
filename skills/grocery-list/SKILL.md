@@ -25,7 +25,13 @@ Other files:
 ## Adding rows (all modes)
 - Each row is `[false, Item, Amount, Section]`. Item is a short plain name ("Yellow onions", "Milk"); reuse the name used before in the history or sheet. Amount is metric [imperial]; for recipe pantry staples start it with `staple, `; for always-buy items write `always buy`; blank if there is no amount. Write a bare count as text with a leading apostrophe (`'4`), so it lines up with the other amounts.
 - Skip an item when a row with the same Item (ignoring case) is already there with Got unticked, and say so. A ticked row does not count.
-- Write new rows directly under the last filled row, with Got formatted as a checkbox. Never change, untick, sort or delete existing rows, except the ticked-row removal above. Do not change the sheet's styling (colours, row heights, rules).
+- Put each new row in its own section, so the list stays in store order (the section order below):
+  - **The section is already in the sheet:** use `insertRows` with side `below` on the last row of that section's first block, then write the new rows there.
+  - **The section is not in the sheet yet:** insert below the last row of the nearest earlier section that is there. If there is no earlier section, insert below the first item row, then use `moveRows` to put that first item row under the new rows.
+  - **The sheet has no items:** write the rows directly under the header, with Got formatted as a checkbox.
+  - Work from the last section up to the first, so that the row numbers above stay right. Inserted rows copy the checkbox and the look of the row they are inserted beside.
+  - After writing, read the sheet again and check that every new row is in its section and has a checkbox.
+- Never change, untick or delete existing rows, except the ticked-row removal above. Do not reorder existing rows unless the user asks. Then use `moveRows`, so each row's tick and amount move with it. Do not change the sheet's styling (colours, row heights, rules).
 - Use the section names exactly as written here, because each one has its own colour in the sheet. Sections, in store order: Produce, Meat, Seafood, Dairy, Bread and tortillas, Canned and dry goods, International / Asian, Frozen, Pantry staples, Extras.
 
 ## Mode 1: Add a meal plan
@@ -43,14 +49,14 @@ Ask about staples first, then fill the sheet in one go.
 5. Add every `## Always buy` item from `household-staples.md`.
 6. Add each item on the meal plan's Breakfast **Items** line, with Amount `breakfast`, in its store section (oatmeal, coffee, pancake mix and syrup go in Canned and dry goods).
 7. Add the staples the user picked in step 2.
-8. Write all of these rows to the sheet in section order.
+8. Write all of these rows to the sheet, each in its own section (see Adding rows).
 9. Reply in a few lines: the sheet link, how many items were added, and the ticked-items question (if any).
 10. Log one history entry for this meal plan (see below): the dinner, side and breakfast recipe names, and the always-buy items, breakfast items, staples and extras added. For a recipe with choices, put the picks in brackets after its name, separated by "and", e.g. `Pick-Your-Own Meat Dinner (salmon and broccolini)`.
 
 ## Mode 2: Add ad-hoc items
 
 When the user says "add paper towels and bread" or similar:
-1. Add the rows to the sheet (food in its store section, everything else in Extras).
+1. Add the rows to the sheet, each in its own section (see Adding rows): food in its store section, everything else in Extras.
 2. Reply in one line with what was added (and anything skipped as already on the list), plus the ticked-items question if any rows are ticked.
 3. Log it: if today's newest history entry exists, add the item names to its Items line; otherwise insert a new entry with `Meals: none`.
 
