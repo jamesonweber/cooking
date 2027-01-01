@@ -24,6 +24,8 @@ In a project, these files live under `/mnt/project-files/` with the same layout 
 
 A recipe with a `## Choices` section (format in `recipes/_TEMPLATE.md`) has main ingredients that the user picks at planning time. `plan-meals` asks and writes a `- **Choices:**` line in `meal-plan.md`; `grocery-list` and `cook-plan` read that line.
 
+The optional iPhone widgets in `widgets/` get their content from `data.json`. `plan-meals` and `grocery-list` replace that file in the user's own widgets, using the links in the `## Widgets` section of `preferences.md`. If you change the keys in `data.json`, update the widget and the skill together. Keep real links and real data out of `widgets/`.
+
 ## Changing or adding a skill
 
 - Each skill is `skills/<name>/SKILL.md` with `name` and `description` frontmatter. The description says when to use it, in one sentence.

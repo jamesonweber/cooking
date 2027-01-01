@@ -1,0 +1,23 @@
+{
+ "at": "2026-11-19T18:00:00Z",
+ "meals": "About 3 meals for 3",
+ "dinners": [
+  {
+   "name": "Chicken tinga",
+   "time": "40 min",
+   "serves": 6
+  },
+  {
+   "name": "Gyudon",
+   "time": "20 min",
+   "serves": 4
+  }
+ ],
+ "sides": [
+  "Simple side salad"
+ ],
+ "breakfast": [
+  "Oatmeal",
+  "Pancakes"
+ ]
+}

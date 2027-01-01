@@ -1,0 +1,24 @@
+{
+ "name": "Grocery List",
+ "prompt": "A widget for iOS that shows the grocery list summary as colourful 2D art, updated with each change Claude makes like the meal plan, and where clicking on the widget opens the grocery list",
+ "look": {
+  "level": 4,
+  "style": "Grocery bag",
+  "idea": "How much to buy, and in which aisles",
+  "hero": "A full grocery bag with the count",
+  "archetype": "picture",
+  "palette": "yellow, lime, pink, sky, orange, navy ink",
+  "type": "rounded"
+ },
+ "hosts": [],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "feed": true,
+ "updates": [
+  {
+   "kind": "chat",
+   "origin": "inferred"
+  }
+ ]
+}

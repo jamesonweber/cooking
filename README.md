@@ -19,6 +19,7 @@ First, **set your preferences.** `preferences.md` holds how many people you cook
 - `history/grocery-history.md`: example shopping history, used to suggest staples that are probably running low.
 - `preferences.md`: an example preferences file.
 - `household-staples.md`: things we always buy and things to keep stocked.
+- `widgets/`: two optional iPhone widgets, for the meal plan and the grocery list, with setup steps.
 
 The grocery list itself is a Claude Sheet, not a file, so it isn't in this repository.
 
