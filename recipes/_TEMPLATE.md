@@ -10,6 +10,13 @@
 - **Equipment:** <key equipment>
 - **Tags:** <protein>, <meal type>, <meal-prep; freezer-friendly only if the source says so>
 
+<!-- Optional. Only for a recipe where the user picks the main ingredients each time it is planned. Delete this section otherwise. One "### <Slot> (pick <how many>)" group per choice; each option has its amount and how to cook it. In Ingredients, write "The <slot> from Choices" for these and list only the fixed ingredients with amounts.
+## Choices
+
+### <Slot, e.g. Vegetables> (pick 1)
+- **<Option>:** <metric amount> [<imperial amount>]. <How long and how to cook it.>
+-->
+
 ## Ingredients
 
 ### <Group name, e.g. Sauce>
